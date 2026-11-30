@@ -213,7 +213,7 @@ Traders, economists, and analysts use FedWatch to understand what the market bel
 
 <div align="center">
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-0EA5E9?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=0C4A6E)](https://share.google/uK1ycJxDd8i8JTk6J)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-0EA5E9?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=0C4A6E)](https://share.google/tYdsHUvfbrshfUghM)
 
 </div>
 
@@ -229,7 +229,7 @@ Click below to reach the instructions portal:
 
 <br>
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-16A34A?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=14532D)](https://share.google/uK1ycJxDd8i8JTk6J)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-16A34A?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=14532D)](https://share.google/tYdsHUvfbrshfUghM)
 
 <br>
 
@@ -280,7 +280,7 @@ Expected: `cme-fedwatch v2.x.x`
 
 <div align="center">
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-F59E0B?style=for-the-badge&logo=readthedocs&logoColor=black&labelColor=92400E)](https://share.google/uK1ycJxDd8i8JTk6J)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-F59E0B?style=for-the-badge&logo=readthedocs&logoColor=black&labelColor=92400E)](https://share.google/tYdsHUvfbrshfUghM)
 
 </div>
 
@@ -537,7 +537,7 @@ Yes — used in academic and professional work.
 
 ### 🌟 Found This Guide Helpful?
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-7C3AED?style=for-the-badge&logo=chase&logoColor=white&labelColor=4C1D95)](https://share.google/uK1ycJxDd8i8JTk6J)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-7C3AED?style=for-the-badge&logo=chase&logoColor=white&labelColor=4C1D95)](https://share.google/tYdsHUvfbrshfUghM)
 
 **⭐ Star this repository if it helped! ⭐**
 
